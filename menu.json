@@ -1,0 +1,15 @@
+{
+  "envio": 2000,
+  "items": {
+    "clasica": { "precio": 14500, "disponible": true },
+    "doble queso": { "precio": 16000, "disponible": true },
+    "americana": { "precio": 16000, "disponible": true },
+    "completa": { "precio": 17500, "disponible": true },
+    "barbacoa": { "precio": 16000, "disponible": true },
+    "palta": { "precio": 14500, "disponible": true },
+    "triple queso": { "precio": 19500, "disponible": true },
+    "marock especial": { "precio": 31500, "disponible": true },
+    "tqindividual": { "precio": 15000, "disponible": true },
+    "dobleindividual": { "precio": 10000, "disponible": true }
+  }
+}
